@@ -1,0 +1,6 @@
+{
+  "name": "INTERIOR STUDIO",
+  "description": "Professional 3D interyer dizayni, mebel tanlash va dizayn variantlarini solishtirish platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
